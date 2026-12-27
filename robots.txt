@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scojaydesigns.com/sitemap.xml
