@@ -279,9 +279,15 @@ h2 {
 }
 
 .featured-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
+}
+
+.featured-grid .product-card {
+  flex: 1 1 calc((100% - 16px) / 2);
+  max-width: calc((100% - 16px) / 2);
 }
 
 .shop-section + .shop-section {
@@ -506,9 +512,13 @@ h2 {
 
 @media (max-width: 860px) {
   .card-grid,
-  .featured-grid,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .featured-grid .product-card {
+    flex-basis: 100%;
+    max-width: 100%;
   }
 
   .equipment-card {
