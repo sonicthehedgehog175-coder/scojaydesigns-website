@@ -63,7 +63,7 @@ window.SCOJAY_SHOP = {
       id: "xl-uv-dtf-decals-gang-rolls",
       name: "XL UV DTF decals and gang rolls",
       price: "$24.99 – $44.99",
-      summary: "Larger glossy rub-on transfers up to 12\" × 48\", rolled in a mailing tube for signs, windows, and large hard surfaces.",
+      summary: "Larger satin/matte rub-on transfers up to 12\" × 48\", rolled in a mailing tube for signs, windows, and large hard surfaces.",
       image: "img/products/xl-uv-dtf-decals-gang-rolls.jpg",
       listingUrl: "https://scojaydesigns.etsy.com/listing/4649038591/custom-xl-uv-dtf-decals-long-gang-rolls",
       featured: false,
