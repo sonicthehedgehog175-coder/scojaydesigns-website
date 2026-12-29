@@ -9,8 +9,9 @@ Public pages are prepared for `https://scojaydesigns.com`.
 - `index.html` — Home, with the five featured Etsy listings
 - `shop.html` — All eleven live Etsy listings
 - `custom.html` — Custom print and cut requests
+- `fishbowl.html` — Custom Fishbowl Inventory reports and Data-module SQL
 
-Fishbowl reports and Endless Strata are intentionally left out. Add a new HTML page and a nav link when those are ready.
+Endless Strata is intentionally left out. Add a new HTML page and a nav link when that is ready.
 
 ## Shop links
 
