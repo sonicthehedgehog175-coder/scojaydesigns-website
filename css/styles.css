@@ -427,6 +427,22 @@ h2 {
   background: #0b0910;
 }
 
+.product-sizes {
+  list-style: none;
+  margin: 4px 0 8px;
+  padding: 10px 0 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.product-sizes li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 0;
+}
+
 .product-kicker,
 .product-price {
   margin: 0;

@@ -6,8 +6,8 @@ Public pages are prepared for `https://scojaydesigns.com`.
 
 ## Pages
 
-- `index.html` — Home, with the five featured Etsy listings
-- `shop.html` — All eleven live Etsy listings
+- `index.html` — Home, with the five featured Etsy listings and the New Additions section
+- `shop.html` — All thirteen live Etsy listings
 - `custom.html` — Custom print and cut requests
 - `fishbowl.html` — Custom Fishbowl Inventory reports and Data-module SQL
 

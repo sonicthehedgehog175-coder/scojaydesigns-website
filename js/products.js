@@ -104,5 +104,23 @@ window.SCOJAY_SHOP = {
       listingUrl: "https://scojaydesigns.etsy.com/listing/4649785071/custom-dual-card-window-deck-box-uv",
       featured: false,
     },
+    {
+      id: "outdoor-vinyl-car-decals",
+      name: "Custom outdoor vinyl car decals",
+      price: "$7.99 – $21.99",
+      summary: "Laminated printed vinyl on Orajet 3651 with Oraguard glossy laminate, contour-cut up to 11.2\" wide, with an optional white border. Upload your artwork through the file upload on the Etsy listing page.",
+      image: "img/products/outdoor-vinyl-car-decals.jpg",
+      listingUrl: "https://scojaydesigns.etsy.com/listing/4651093324/custom-outdoor-vinyl-decals-car-decals",
+      featured: false,
+    },
+    {
+      id: "xl-outdoor-vinyl-car-decals",
+      name: "XL outdoor vinyl car decals",
+      price: "$27.99 – $47.99",
+      summary: "Larger laminated printed vinyl decals on Orajet 3651 with Oraguard glossy laminate, contour-cut up to 11.2\" × 48\", with an optional white border. Shipped rolled in a tube. Upload your artwork through the file upload on the Etsy listing page.",
+      image: "img/products/xl-outdoor-vinyl-car-decals.jpg",
+      listingUrl: "https://scojaydesigns.etsy.com/listing/4651096438/custom-xl-uv-dtf-decals-long-gang-rolls",
+      featured: false,
+    },
   ],
 };
